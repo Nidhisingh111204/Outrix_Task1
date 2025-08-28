@@ -1,0 +1,77 @@
+.category-btn {
+  background: #B22222;       /* Firebrick Red */
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  margin: 5px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.category-btn:hover {
+  background: #8B0000;       /* Darker Red on hover */
+  color: white;
+}
+
+.welcome-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 64px;          
+  font-weight: normal;
+  color: #8B0000;            /* Dark Red */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4); /* Slight glow */
+}
+.tagline-text {
+  font-family: 'Great Vibes', cursive; /* Same font */
+  font-size: 36px;                     /* Slightly smaller */
+  font-weight: normal;
+  color: #B22222;                      /* Firebrick Red */
+  margin-top: -15px;                   /* Closer to Welcome */
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+button {
+  padding: 8px 14px;
+  margin: 10px;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ff1a1a;
+}
+/* Top-left corner placement */
+.top-left-auth {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+/* Auth button style */
+.auth-btn {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.auth-btn:hover {
+  background-color: #b71c1c;
+}
+
+/* Hello message same as welcome */
+.hello-text {
+  font-family: "Cinzel", serif; /* same font as welcome */
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+  color: #fff;
+}
+
